@@ -63,25 +63,6 @@ Git · Docker · RabbitMQ · Postman · Figma · Selenium · Jira
 - Authentication and robustness for cyber-physical systems, scaled to handle 1,000+ concurrent user requests without compromising integrity.  
 **Tech:** Python, MySQL, JS, HTML
 
----
-
-## 💼 Professional Experience
-
-### 🔧 Software Development Engineer | Robotspace Robotics & Automation (Hyderabad, India)  
-*Oct 2023 – Jul 2024*  
-- Developed an ERP connecting machines, robotic arms, and operators (React, Python, REST APIs).  
-- Built real-time dashboards and remote-control web apps.  
-- Integrated C++ hardware modules, improving uptime by 30%.  
-- Implemented CI/CD pipelines on Linux and automated testing.
-
-### 💻 Associate Software Developer | GKB Labs LLP (Hyderabad, India)  
-*Jan 2023 – Sep 2023*  
-- Built a custom CRM (Rep Donkey) using Laravel, PHP, jQuery, and PostgreSQL.  
-- Improved sales performance by ~25% through workflow automation.  
-- Optimized DB queries for 40% faster retrieval.  
-- Designed and implemented inventory automation features.
-
----
 
 ## 🎓 Education & Certifications
 
@@ -112,19 +93,6 @@ Git · Docker · RabbitMQ · Postman · Figma · Selenium · Jira
 - Edge / robotics integrations and cyber-physical systems  
 - Developer tooling and productivity automation  
 
----
-
-## 📫 Let’s Connect
-
-<div align="center">
-  
-[![LinkedIn](https://img.shields.io/badge/-LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/deepaksinghdev/)  
-[![GitHub](https://img.shields.io/badge/-GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/deepakSingh-dev)  
-[![Email](https://img.shields.io/badge/-Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:dsingh12@stevens.edu)
-
-</div>
-
----
 
 <div align="center">
   
