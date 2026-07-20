@@ -6,18 +6,6 @@
 
 ---
 
-## 🚀 About Me
-
-I'm a passionate **Full-Stack Developer** and **AI/ML practitioner** currently pursuing graduate studies and building production-ready web and automation systems. I enjoy creating end-to-end applications, integrating ML models where they make sense, and improving developer workflows through automation.
-
-- 🎓 Graduate student at **Stevens Institute of Technology** (Information Systems / Data Analytics & ML focus)
-- 💼 Former **Software Development Engineer** at Robotspace Robotics & Automation  
-- 💻 Former **Associate Software Developer** at GKB Labs LLP  
-- 🌱 Exploring **AI-powered automation**, **cyber-physical systems**, and **financial data ML**
-- 📍 Based in **Hoboken, NJ**
-
----
-
 ## 🛠️ Tech Stack
 
 ### Languages & Runtime
